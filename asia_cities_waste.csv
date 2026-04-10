@@ -1,0 +1,16 @@
+city,aqi,waste,segregation,sources
+delhi,320,11000,30,vehicle|waste_burning|industrial|construction_dust
+mumbai,180,7000,50,vehicle|construction_dust
+bangkok,250,10500,40,vehicle|industrial
+beijing,410,23000,60,vehicle|industrial|dust_storm
+tokyo,70,5000,80,vehicle
+bengaluru,160,6500,55,vehicle|construction_dust
+chennai,140,6000,60,vehicle|industrial
+kolkata,190,7200,45,vehicle|waste_burning
+hyderabad,150,5800,65,vehicle
+karachi,280,12000,35,vehicle|industrial
+lahore,300,13000,30,vehicle|industrial|dust_storm
+dhaka,260,14000,25,vehicle|waste_burning
+jakarta,220,9000,50,vehicle|industrial
+singapore,60,3000,90,vehicle
+seoul,110,4500,70,vehicle|industria
